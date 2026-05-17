@@ -1008,6 +1008,64 @@
     color: rgba(255,255,255,0.3);
     letter-spacing: 0.08em;
   }
+
+  .donate-motto {
+    font-family: 'Noto Serif TC', serif;
+    font-size: 15px;
+    font-style: italic;
+    color: rgba(255,255,255,0.45);
+    letter-spacing: 0.06em;
+    margin-top: 8px;
+    margin-bottom: 0;
+  }
+
+  .donate-menno {
+    margin-top: 32px;
+    padding: 20px 24px;
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 8px;
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    text-align: left;
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .donate-menno-icon {
+    font-size: 24px;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .donate-menno-text {
+    font-family: 'Noto Sans TC', sans-serif;
+    font-size: 13px;
+    color: rgba(255,255,255,0.55);
+    line-height: 1.9;
+    letter-spacing: 0.03em;
+  }
+
+  .donate-menno-text strong {
+    color: rgba(255,255,255,0.85);
+    font-weight: 500;
+  }
+
+  .donate-menno-sub {
+    display: block;
+    margin-top: 6px;
+    font-size: 11px;
+    color: rgba(196,154,108,0.6);
+    font-style: italic;
+    letter-spacing: 0.08em;
+  }
+
+  @media (max-width: 900px) {
+    .donate-menno { padding: 16px 18px; }
+    .donate-menno-text { font-size: 12px; }
+  }
   .donate-author {
     margin-top: 28px;
     font-family: 'Playfair Display', serif;
@@ -1582,6 +1640,7 @@
       <div class="donate-icon">☕</div>
       <div class="donate-title">如果你看完，喜歡本書內容，歡迎實際贊助支持。</div>
       <div class="donate-sub">每一份支持都讓下一本書離你更近。</div>
+      <div class="donate-motto">每一筆支持，都在複利善的力量。</div>
       <a class="donate-ecpay-btn" href="https://p.ecpay.com.tw/B2B2E9E" target="_blank" rel="noopener">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
           <rect width="24" height="24" rx="4" fill="white" fill-opacity="0.15"/>
@@ -1594,6 +1653,14 @@
         <div class="donate-qr-label">或掃描 QR Code 直接贊助</div>
       </div>
       <div class="donate-author">黃彥智 Ian Huang</div>
+      <div class="donate-menno">
+        <div class="donate-menno-icon">🏥</div>
+        <div class="donate-menno-text">
+          每筆贊助金額的 <strong>18%</strong> 將捐給<strong>門諾基金會</strong>，<br>
+          支持花蓮偏鄉醫療與弱勢族群服務。<br>
+          <span class="donate-menno-sub">善意，也可以複利。</span>
+        </div>
+      </div>
     </div>
   </div>
 </section>
